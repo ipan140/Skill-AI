@@ -1,9 +1,12 @@
 # Template Ignore Universal untuk AI & Harness
 # Salin/rename file ini ke root proyek sesuai tool yang dipakai:
-# - Cursor        : .cursorignore
-# - Windsurf      : .codeiumignore
-# - Cline/RooCode : .clineignore
-# - Git / AG / OpenCode / Claude Code: pastikan juga masuk ke .gitignore
+# - Antigravity (AG) : .gitignore (dan/atau .agentignore jika dipakai)
+# - OpenCode         : .gitignore
+# - Claude Code      : .gitignore (atau .claudeignore)
+# - Codex / Copilot  : .gitignore
+# - Cursor           : .cursorignore
+# - Windsurf         : .codeiumignore
+# - Cline / Roo Code : .clineignore
 
 # Dependencies & Build (hemat token, jangan di-index AI)
 node_modules/
