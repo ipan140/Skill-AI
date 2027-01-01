@@ -1,0 +1,33 @@
+# Template Ignore Universal untuk AI & Harness
+# Salin/rename file ini ke root proyek sesuai tool yang dipakai:
+# - Cursor        : .cursorignore
+# - Windsurf      : .codeiumignore
+# - Cline/RooCode : .clineignore
+# - Git / AG / OpenCode / Claude Code: pastikan juga masuk ke .gitignore
+
+# Dependencies & Build (hemat token, jangan di-index AI)
+node_modules/
+dist/
+build/
+.next/
+out/
+target/
+__pycache__/
+.pytest_cache/
+
+# Secret & Environment (WAJIB untuk keamanan)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+*.local
+
+# Metadata & Logs
+.vscode/
+.idea/
+.DS_Store
+*.log
+logs/
+coverage/
